@@ -44,12 +44,15 @@
 
 ## 📌 Featured Projects
 
-Here are some of the projects I've worked on:
+Here are some projects I've developed while learning and
+improving my technical skills.
 
-- 🐍 **Python Student Information Organizer** – Organizing and managing student information using Python.
-- 🗄️ **Smart Event Management System** – A SQL database project focused on event and booking management.
-- 📊 **Excel Dashboards** – Interactive dashboards for Finance, Healthcare and Marketing analytics.
-- 📈 **Superstore Sales Dashboard** – My first Power BI dashboard exploring sales performance and business insights.
+| Project | Description | Technology |
+|---|---|---|
+| Student Information Organizer | Manage student records and information | Python |
+| Smart Event Management System | Database for event and booking management | SQL |
+| Excel Dashboards | Finance, Healthcare and Marketing analytics | Excel |
+| Superstore Sales Dashboard | Sales analysis and visualization | Power BI |
 
 Explore my repositories for more projects!
 
@@ -57,9 +60,10 @@ Explore my repositories for more projects!
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=aadil1703&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aadil1703&layout=compact&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=aadil1703&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aadil1703&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
 
 ---
 
