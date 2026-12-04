@@ -58,13 +58,11 @@ Explore my repositories for more projects!
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Activity
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aadil1703&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aadil1703&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
+You can explore my repositories, contributions, and ongoing projects here:
 
+[![GitHub](https://img.shields.io/badge/Explore_My_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aadil1703)
 ---
 
 ## 🤝 Let's Connect!
