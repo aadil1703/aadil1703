@@ -69,7 +69,7 @@ You can explore my repositories, contributions, and ongoing projects here:
 
 I'm always interested in connecting with people who share an interest in technology, AI and innovation.
 
-- 💼 LinkedIn: [Connect with me] www.linkedin.com/in/aadil-shaikh-987533387
+- 💼 LinkedIn: [Connect with me] www.linkedin.com/in/aadilshaikh1
 - 💻 GitHub: [aadil1703](https://github.com/aadil1703)
 
 ---
